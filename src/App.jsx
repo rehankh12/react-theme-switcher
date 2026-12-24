@@ -4,6 +4,7 @@ import { ThemeProvider } from "./contexts/theme";
 import ThemeBtn from "./components/ThemeBtn";
 import Card from "./components/Card";
 import Card2 from "./components/Card2";
+import Card3 from "./components/Card3";
 
 function App() {
   const [themeMode, setThemeMode] = useState("light");
@@ -52,14 +53,21 @@ function App() {
               3 Products
             </span>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 justify-items-center p-4 gap-8 w-full max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 justify-items-center p-4 gap-8 w-full max-w-7xl mx-auto">
             <Card />
             <Card2 />
+            <Card3 />
           </div>
         </main>
-        <footer className="text-center border-t py-6  border-slate-200 dark:border-slate-800">
+        <footer className="text-center flex justify-between border-t px-15 py-6  border-slate-200 dark:border-slate-800">
           <p className="text-slate-500 dark:text-slate-400 text-sm">
             &copy; 2026 ShopX. All rights reserved
+          </p>
+          <p className="text-slate-500 dark:text-slate-400 text-sm">
+            Designed & Developed by{" "}
+            <span className="text-blue-600 hover:text-blue-400 dark:text-blue-400 font-bold dark:hover:text-blue-300 cursor-pointer">
+              Rehan.
+            </span>
           </p>
         </footer>
       </div>
