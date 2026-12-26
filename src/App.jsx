@@ -64,7 +64,7 @@ function App() {
             &copy; 2026 ShopX. All rights reserved
           </p>
           <p className="text-slate-500 dark:text-slate-400 text-sm">
-            Designed & Developed by
+            Designed & Developed by{" "}
             <span className="text-blue-600 hover:text-blue-400 dark:text-blue-400 font-bold dark:hover:text-blue-300 cursor-pointer">
               Rehan.
             </span>
