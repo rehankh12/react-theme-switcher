@@ -59,12 +59,12 @@ function App() {
             <Card3 />
           </div>
         </main>
-        <footer className="text-center flex justify-between border-t px-15 py-6  border-slate-200 dark:border-slate-800">
+        <footer className="text-center flex justify-between border-t px-15 py-6 gap-3 border-slate-200 dark:border-slate-800">
           <p className="text-slate-500 dark:text-slate-400 text-sm">
             &copy; 2026 ShopX. All rights reserved
           </p>
           <p className="text-slate-500 dark:text-slate-400 text-sm">
-            Designed & Developed by{" "}
+            Designed & Developed by
             <span className="text-blue-600 hover:text-blue-400 dark:text-blue-400 font-bold dark:hover:text-blue-300 cursor-pointer">
               Rehan.
             </span>

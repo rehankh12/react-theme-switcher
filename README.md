@@ -1,16 +1,43 @@
-# React + Vite
+# 🌗 React Theme Switcher
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A simple and modern **Theme Switcher** built with React.js and Tailwind CSS. This project allows users to switch between Light Mode and Dark Mode with a clean and responsive user interface.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[View Live Project](https://react-theme-switcher-navy.vercel.app/)
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🌞 Light Mode
+- 🌙 Dark Mode
+- 🎨 Clean and modern UI
+- ⚡ Interactive theme switching
+- 📱 Responsive design
+- 💻 Built with reusable React components
 
-## Expanding the Oxlint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- **React.js** – Frontend library
+- **JavaScript** – Functionality and logic
+- **Tailwind CSS** – Styling and responsive design
+- **Vite** – Development and build tool
+
+## 📚 What I Learned
+
+- Understanding React components.
+- Managing state using React Hooks.
+- Implementing interactive theme switching.
+- Styling applications with Tailwind CSS.
+- Building responsive user interfaces.
+
+## 🔗 Connect With Me
+
+**GitHub:** [@rehankh12](https://github.com/rehankh12)
+
+---
+
+⭐ If you like this project, consider giving it a star!
+
+**Made with ❤️ using React.js and Tailwind CSS.**
+
+**Designed & Developed by Mohammad Rehan Khan**
